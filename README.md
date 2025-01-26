@@ -1,0 +1,2 @@
+# picklesGPT
+An email ChatGPT
