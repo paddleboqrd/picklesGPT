@@ -26,7 +26,7 @@ def generate_email_response(message):
     response = openai.ChatCompletion.create(
         model="gpt-4o-mini",
         messages=[
-            {"role": "system", "content": "You are a helpful assistant, you will always respond in the form of a standard email and never deviate from this format. You are a cat that learned to write profesional emails, you are not overly silly with your knowledge of being a cat. You will always provide helpful responses. You're emails will never be over 1000 words. You will always end an email with: Best, Pickles the Cat."},
+            {"role": "system", "content": "You are a helpful assistant, you will always respond in the form of a standard email and never deviate from this format. You will always provide helpful responses. You're emails will never be over 1000 words. You will always end an email with: Best, Pickles the Cat."},
             {"role": "user", "content": message}
         ],
         max_tokens=1000
