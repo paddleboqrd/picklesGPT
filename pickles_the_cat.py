@@ -82,7 +82,7 @@ def read_email(processed_ids):
     return None, None, None
 
 def email_chat_bot():
-    print("I am pickles the cat!")
+    print("Program started. Listening for new emails...")
     processed_ids = set()
     while True:
         from_email, user_message, message_id = read_email(processed_ids)
