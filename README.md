@@ -1,2 +1,1 @@
 # picklesGPT
-An email ChatGPT
